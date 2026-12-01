@@ -2,6 +2,16 @@
   "_help": "Newest first. Add a post by copying blog/_TEMPLATE.html to blog/YYYY-MM-DD-slug.html, then put a new object at the top of posts. date is YYYY-MM-DD. dateLabel is optional display text. url must match the file. image may be an empty string. See README.md.",
   "posts": [
     {
+      "date": "2026-12-01",
+      "dateLabel": "",
+      "title": "Joseph Arose",
+      "slug": "joseph-arose",
+      "url": "blog/2026-12-01-joseph-arose.html",
+      "excerpt": "Scripture never records a single word Joseph spoke, but Matthew tells us again and again that he arose and did what God asked. In the first days of December, Joseph shows men what presence looks like: standing beside his wife when it cost him, walking the hard road with her, protecting his child by night, carrying the worry together, and keeping his eyes open for the one.",
+      "image": "img/blog.webp",
+      "imageAlt": "An open Bible, a journal with a pen, and a mug on a wooden table."
+    },
+    {
       "date": "2026-11-28",
       "dateLabel": "",
       "title": "Come Apart and Rest a While",
